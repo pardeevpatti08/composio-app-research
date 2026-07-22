@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / Data
+data/agent_log.jsonl
+# NOTE: data/*.json are intentional artifacts and SHOULD be tracked.
+# Only the verbose agent log is excluded.
+
+# IDEs
+.vscode/
+.idea/

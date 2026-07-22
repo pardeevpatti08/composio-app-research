@@ -1,0 +1,5133 @@
+[
+  {
+    "name": "Salesforce",
+    "category": "CRM and Sales",
+    "one_line_description": "Connect REST API uses OAuth to securely identify your application before connecting to Salesforce.",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mcp",
+      "breadth_estimate": "broad",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://developer.salesforce.com/docs/platform/connect-rest-api/guide/intro_using_oauth.html",
+    "confidence": null
+  },
+  {
+    "name": "HubSpot",
+    "category": "Apps/Developer Platform",
+    "one_line_description": "Overview of authentication for apps on HubSpot's developer platform.",
+    "auth_methods": [
+      "OAuth",
+      "API Key"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "oauth2",
+      "breadth_estimate": "moderate",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+    "confidence": 0.5
+  },
+  {
+    "name": "Pipedrive",
+    "category": "Research",
+    "one_line_description": "A record of a research activity.",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "graphql",
+      "breadth_estimate": "moderate",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.pipedrive.com/docs/api/v1",
+    "confidence": 0.8
+  },
+  {
+    "name": "Attio",
+    "category": "SaaS",
+    "one_line_description": "Revolutionary CRM platform with customisable, powerful and data-driven features.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "sdk",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.attio.com/docs/overview",
+    "confidence": 1
+  },
+  {
+    "name": "Twenty",
+    "category": "CRM and Sales",
+    "one_line_description": "A production-ready CRM that can be reshaped as you go.",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "webhook_only",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.twenty.com/getting-started/introduction",
+    "confidence": 1
+  },
+  {
+    "name": "Podio",
+    "category": "SaaS Platform",
+    "one_line_description": "Complete programmable interface to all Podio functionality",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.podio.com",
+    "confidence": 1
+  },
+  {
+    "name": "Zoho CRM",
+    "category": "CRM and Sales",
+    "one_line_description": "Fetch metadata of modules, fields, layouts, custom views, and related lists.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "graphql",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "none"
+    },
+    "evidence_url": "https://www.zoho.com/crm/developer/docs/api/v8/",
+    "confidence": 0
+  },
+  {
+    "name": "Close",
+    "category": "SaaS Developer Platform",
+    "one_line_description": "Close Developer Platform gives everything you or your AI agents need.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developer.close.com/.md",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://developer.copper.com"
+      },
+      "confidence": {
+        "type": "number",
+        "value": null
+      }
+    },
+    "evidence_url": "https://developer.copper.com",
+    "name": "Copper"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://api.docs.dealcloud.com",
+    "name": "DealCloud"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "none_found"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "not_public"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "not_public"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "none"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://www.zendesk.com/in/help-center-closed/?utm_campaign=text&utm_content=developers.zendesk.com&utm_medium=poweredbyzendesk&utm_source=helpcenter-closed#georedirect"
+      },
+      "confidence": {
+        "type": "number",
+        "value": "0"
+      }
+    },
+    "evidence_url": "https://www.zendesk.com/in/help-center-closed/?utm_campaign=text&utm_content=developers.zendesk.com&utm_medium=poweredbyzendesk&utm_source=helpcenter-closed#georedirect",
+    "name": "Zendesk"
+  },
+  {
+    "name": "Intercom",
+    "category": "Support and Helpdesk",
+    "one_line_description": "Integrate with Intercom by building apps on the complete AI customer service platform.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.intercom.com",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "name": "Freshdesk",
+    "category": "SaaS",
+    "one_line_description": "Support and Helpdesk platform for businesses worldwide",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "sdk",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.freshdesk.com",
+    "confidence": 1
+  },
+  {
+    "name": "Front",
+    "category": "Company",
+    "one_line_description": "Front is a customer support platform that provides ticketing, knowledge base, live chat, and integrations.",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token",
+      "jwt",
+      "pat",
+      "saml",
+      "none_found",
+      "unknown"
+    ],
+    "self_serve": false,
+    "gate_type": "not_public",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://front.com/developers",
+    "confidence": 1.0
+  },
+  {
+    "name": "Pylon",
+    "category": "Support and Helpdesk",
+    "one_line_description": "First support platform built for B2B, track customer issues across any channel, automate with AI, and design the perfect support engine.",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "unknown",
+    "gate_type": "none",
+    "api_surface": {
+      "type": "none_found",
+      "breadth_estimate": "narrow",
+      "mcp_exists": "false"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://docs.usepylon.com/pylon-docs",
+    "confidence": "1"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://liveagent.com/developers",
+    "name": "LiveAgent"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "bearer_token"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "paid_plan",
+          "approval_required",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "graphql",
+              "mcp",
+              "mixed",
+              "none_found"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://www.plain.com/docs/graphql/introduction",
+    "name": "Plain"
+  },
+  {
+    "type": "object",
+    "name": "Help Scout",
+    "category": "Support and Helpdesk",
+    "one_line_description": "Customer support platform with features like inbox, beacon, and docs.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "webhook_only",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.helpscout.com",
+    "confidence": 1
+  },
+  {
+    "name": "Gorgias",
+    "category": "SaaS",
+    "one_line_description": "Support and Helpdesk platform",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "unknown",
+    "gate_type": "none",
+    "api_surface": {
+      "type": "none_found",
+      "breadth_estimate": "none",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://developers.gorgias.com",
+    "confidence": "unknown"
+  },
+  {
+    "name": "Gladly",
+    "category": "Support and Helpdesk",
+    "one_line_description": "A platform with people at the heart of it",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developer.gladly.com",
+    "confidence": 1
+  },
+  {
+    "name": "Slack",
+    "category": "Communications and Messaging",
+    "one_line_description": "Authentication overview for Slack apps",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.slack.dev/authentication/",
+    "confidence": 0
+  },
+  {
+    "name": "Twilio",
+    "category": "Communications and Messaging",
+    "one_line_description": "Explore live events and on-demand training for Twilio developers",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "true",
+    "gate_type": "none",
+    "api_surface": {
+      "type": "webhook_only",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "false"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.twilio.com/series/twilio-developers-hub/landing_page",
+    "confidence": "0"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://www.zoho.com/developer/",
+    "name": "Zoho Cliq"
+  },
+  {
+    "name": "Lark (Larksuite)",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://open.larksuite.com/",
+    "confidence": 0.0
+  },
+  {
+    "name": "Pumble",
+    "category": "Communications and Messaging",
+    "one_line_description": "Login to Developers",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": "none_found"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://developers.pumble.com",
+    "confidence": "0"
+  },
+  {
+    "name": "Discord",
+    "category": "Communications and Messaging",
+    "one_line_description": "Build bots and integrations on Discord, or connect your game with rich presence, voice chat, and more.",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "sdk",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.discord.com/developers/intro",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://core.telegram.org/api",
+    "name": "Telegram"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview"
+      },
+      "confidence": {
+        "type": "number",
+        "value": 1
+      }
+    },
+    "evidence_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview",
+    "name": "WhatsApp Business"
+  },
+  {
+    "type": "object",
+    "name": "Aircall",
+    "category": "Communications and Messaging",
+    "one_line_description": "Phone app for business communications",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "sdk",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.aircall.io",
+    "confidence": 1
+  },
+  {
+    "name": "Vonage",
+    "category": "Communication",
+    "one_line_description": "Vonage provides a range of APIs for building communication applications.",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token",
+      "jwt",
+      "pat",
+      "saml",
+      "none_found",
+      "unknown"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://developer.vonage.com",
+    "confidence": 0.9
+  },
+  {
+    "type": "object",
+    "name": "Google Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_description": "Promote your website, products, and app to the right users with Google Ads.",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "webhook_only"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.google.com/google-ads",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api",
+    "name": "Meta Ads"
+  },
+  {
+    "name": "LinkedIn Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_description": "None found",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "false",
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "none_found",
+      "breadth_estimate": "none",
+      "mcp_exists": "none_found"
+    },
+    "buildability": {
+      "verdict": "not_buildable",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://learn.microsoft.com/developers",
+    "confidence": 0
+  },
+  {
+    "name": "GoHighLevel",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://highlevel.stoplight.io/",
+    "confidence": 0.0
+  },
+  {
+    "name": "Mailchimp",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_description": "Power timely, relevant marketing campaigns with custom data pulled directly from your app.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://mailchimp.com/developer/",
+    "confidence": 1
+  },
+  {
+    "name": "Klaviyo",
+    "category": "Research Records",
+    "one_line_description": "Extract the required research record. evidence_url must equal the fetched evidence URL.",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "none_found",
+      "breadth_estimate": "narrow",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "not_buildable",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://developers.klaviyo.com/en",
+    "confidence": 0.5
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "api"
+            ]
+          }
+        },
+        "breadth_estimate": {
+          "type": "string",
+          "enum": [
+            "moderate"
+          ]
+        },
+        "mcp_exists": {
+          "type": "boolean"
+        }
+      }
+    },
+    "buildability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict",
+        "blocker"
+      ],
+      "properties": {
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "easy"
+          ]
+        },
+        "blocker": {
+          "type": "string",
+          "enum": [
+            "none"
+          ]
+        }
+      }
+    },
+    "evidence_url": "https://developer.systeme.io/reference/api",
+    "confidence": {
+      "type": "number",
+      "value": 1
+    },
+    "name": "systeme.io"
+  },
+  {
+    "name": "Pinterest",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_description": "One API to seamlessly integrate with Pinterest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.pinterest.com",
+    "confidence": 1
+  },
+  {
+    "name": "Threads (Meta)",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_description": "The Threads API enables developers to build their own unique integrations.",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "graphql"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.facebook.com/documentation/threads",
+    "confidence": 0
+  },
+  {
+    "name": "SendGrid",
+    "category": "SaaS",
+    "one_line_description": "Build transactional and marketing email solutions with Twilio SendGrid.",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "sdk",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "false"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://www.twilio.com:443/docs/sendgrid",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://shopify.dev/docs/api"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://shopify.dev/docs/api",
+    "name": "Shopify"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "api"
+            ]
+          }
+        },
+        "breadth_estimate": {
+          "type": "string",
+          "enum": [
+            "moderate"
+          ]
+        },
+        "mcp_exists": {
+          "type": "boolean"
+        }
+      }
+    },
+    "buildability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict",
+        "blocker"
+      ],
+      "properties": {
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "easy"
+          ]
+        },
+        "blocker": {
+          "type": "string",
+          "enum": [
+            "none"
+          ]
+        }
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://woocommerce.com/document/woocommerce-rest-api/",
+    "name": "WooCommerce"
+  },
+  {
+    "name": "BigCommerce",
+    "category": "Ecommerce",
+    "one_line_description": "SaaS ecommerce platform for building and scaling online stores",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.bigcommerce.com/.md",
+    "confidence": 0
+  },
+  {
+    "name": "Salesforce Commerce Cloud",
+    "category": "Ecommerce",
+    "one_line_description": "Commerce Cloud | Salesforce Developer Center",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "unknown",
+    "gate_type": "none",
+    "api_surface": {
+      "type": "none_found",
+      "breadth_estimate": "narrow",
+      "mcp_exists": "false"
+    },
+    "buildability": {
+      "verdict": "not_buildable",
+      "blocker": "limited_api_surface"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://developer.salesforce.com/docs/commerce",
+    "confidence": "unknown"
+  },
+  {
+    "name": "Magento (Adobe Commerce)",
+    "category": "Ecommerce",
+    "one_line_description": "Build your commerce vision with Adobe Commerce",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token",
+      "jwt",
+      "pat",
+      "saml"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://developer.adobe.com/commerce",
+    "confidence": 0
+  },
+  {
+    "name": "Squarespace",
+    "category": "Ecommerce",
+    "one_line_description": "Build custom sites and integrate with 3rd party tools",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://developers.squarespace.com",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://docs.ecwid.com/",
+    "name": "Ecwid"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://gumroad.com/api",
+    "name": "Gumroad"
+  },
+  {
+    "name": "Amazon Selling Partner",
+    "category": "64da85507e9e01003fb6c1cb",
+    "one_line_description": "Steps to onboard a service provider",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developer-docs.amazon/sp-api",
+    "confidence": 0.8
+  },
+  {
+    "name": "fanbasis",
+    "category": "Ecommerce",
+    "one_line_description": "Unknown",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "unknown",
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": "none_found"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://fanbasis.com/api/docs",
+    "confidence": "0"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://docs.dataforseo.com/v3/",
+    "name": "DataForSEO"
+  },
+  {
+    "name": "SE Ranking",
+    "category": "SEO Platform",
+    "one_line_description": "An SEO platform that maximizes ROI, not costs",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://seranking.com/api",
+    "confidence": 1.0
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none_found"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "api"
+            ]
+          }
+        },
+        "breadth_estimate": {
+          "type": "string",
+          "enum": [
+            "moderate"
+          ]
+        },
+        "mcp_exists": {
+          "type": "boolean"
+        }
+      }
+    },
+    "buildability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict",
+        "blocker"
+      ],
+      "properties": {
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "easy"
+          ]
+        },
+        "blocker": {
+          "type": "string",
+          "enum": [
+            "none"
+          ]
+        }
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://docs.ahrefs.com/",
+    "name": "Ahrefs"
+  },
+  {
+    "name": "MrScraper",
+    "category": "Data, SEO and Scraping",
+    "one_line_description": "All-in-one guide to understanding, configuring, and using the MrScraper scraping platform.",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token",
+      "jwt",
+      "pat",
+      "saml"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://docs.mrscraper.com/docs/getting-started/overview",
+    "confidence": 1
+  },
+  {
+    "name": "Apify",
+    "category": "Programming Language",
+    "one_line_description": "The official library for creating Apify Actors in Python, providing tools for web scraping, automation, and data storage integration.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "sdk",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.apify.com",
+    "confidence": 0.9
+  },
+  {
+    "name": "Firecrawl",
+    "category": "Data, SEO and Scraping",
+    "one_line_description": "Web data gathering powered by AI",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mcp",
+      "breadth_estimate": "broad",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.firecrawl.dev/introduction",
+    "confidence": 1
+  },
+  {
+    "name": "Bright Data",
+    "category": "Data, SEO and Scraping",
+    "one_line_description": "Web data platform with 400M+ IP proxy network, 1000+ pre-built scrapers, ready-made datasets and AI-ready APIs.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "webhook_only",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.brightdata.com/introduction",
+    "confidence": 0
+  },
+  {
+    "name": "Sherlock",
+    "category": "Data, SEO and Scraping",
+    "one_line_description": "Hunt down social media accounts by username across 400+ social networks",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://github.com/sherlock-project/sherlock",
+    "confidence": null
+  },
+  {
+    "name": "Waterfall.io",
+    "category": "SaaS",
+    "one_line_description": "Data, SEO and Scraping platform",
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "webhook_only",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.waterfall.io/v1/introduction",
+    "confidence": 0
+  },
+  {
+    "name": "Clay",
+    "category": "SaaS developer-platform",
+    "one_line_description": "A SaaS developer platform for data, SEO and scraping",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.clay.com",
+    "confidence": 1
+  },
+  {
+    "name": "GitHub",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_description": "Create integrations, retrieve data, and automate your workflows with the GitHub REST API.",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token",
+      "jwt",
+      "pat"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.github.com/en/rest",
+    "confidence": 1
+  },
+  {
+    "name": "Vercel",
+    "category": "Research",
+    "one_line_description": "Extract the required research record. evidence_url must equal the fetched evidence URL.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "breadth_estimate",
+        "mcp_exists"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "none_found",
+            "webhook_only",
+            "api",
+            "sdk",
+            "graphql",
+            "mcp",
+            "mixed",
+            "unknown"
+          ]
+        },
+        "breadth_estimate": {
+          "type": "string",
+          "enum": [
+            "none",
+            "narrow",
+            "moderate",
+            "broad",
+            "unknown"
+          ]
+        },
+        "mcp_exists": {
+          "type": "boolean"
+        }
+      }
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://vercel.com/docs/rest-api",
+    "confidence": 0.9
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+    "name": "Netlify"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://developers.cloudflare.com/api/",
+    "name": "Cloudflare"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://supabase.com/docs"
+      },
+      "confidence": {
+        "type": "number",
+        "value": "1"
+      }
+    },
+    "evidence_url": "https://supabase.com/docs",
+    "name": "Supabase"
+  },
+  {
+    "name": "Neo4j",
+    "category": "Graph Database",
+    "one_line_description": "A graph database is a type of NoSQL database that stores data as nodes and edges.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://neo4j.com/docs/api",
+    "confidence": 0.9
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://docs.snowflake.com/en/",
+    "name": "Snowflake"
+  },
+  {
+    "name": "MongoDB Atlas",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_description": "Atlas Programmatic Access provides a way to interact with Atlas programmatically for administrative tasks or managing deployments.",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://www.mongodb.com/docs/atlas/api/",
+    "confidence": 1
+  },
+  {
+    "name": "Datadog",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_description": "Datadog is a monitoring and analytics platform.",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token",
+      "jwt",
+      "pat",
+      "saml"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mixed",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://docs.datadoghq.com/developer",
+    "confidence": 0
+  },
+  {
+    "name": "Sentry",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_description": "The Sentry web API is used to access the Sentry platform programmatically.",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "none"
+    },
+    "evidence_url": "https://docs.sentry.io/api/",
+    "confidence": 1
+  },
+  {
+    "name": "Notion",
+    "category": "Productivity and Project Management",
+    "one_line_description": "Notion API documentation reference",
+    "auth_methods": [
+      "bearer_token"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.notion.com/reference/intro",
+    "confidence": 1
+  },
+  {
+    "name": "Airtable",
+    "category": "Productivity and Project Management",
+    "one_line_description": "Everyone's app platform",
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "basic_auth",
+      "bearer_token",
+      "jwt",
+      "pat",
+      "saml"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "webhook_only",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://airtable.com/developers/web/api/introduction",
+    "confidence": 1
+  },
+  {
+    "name": "Linear",
+    "category": "Productivity Tool",
+    "one_line_description": "A simple and scalable tool for teams to manage their work",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "graphql",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://linear.app/developers",
+    "confidence": 0.9
+  },
+  {
+    "type": "object",
+    "name": "Jira",
+    "category": "Productivity and Project Management",
+    "one_line_description": "Developer Documentation for Jira",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "false",
+    "gate_type": "none",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://developer.atlassian.com",
+    "confidence": "0"
+  },
+  {
+    "name": "Asana",
+    "category": "Productivity and Project Management",
+    "one_line_description": "Integrate tools, automate actions, and customize workflows with Asana’s developer platform.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.asana.com",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://developer.monday.com",
+    "name": "Monday.com"
+  },
+  {
+    "name": "ClickUp",
+    "category": "Productivity and Project Management",
+    "one_line_description": "Build integrations and apps with our Public API.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developer.clickup.com/",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://docs.superhuman.com/developers/apis/v1",
+    "name": "Coda"
+  },
+  {
+    "name": "Smartsheet",
+    "category": "Productivity and Project Management",
+    "one_line_description": "Develop applications that request user authorization to access Smartsheet data.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developers.smartsheet.com/",
+    "confidence": 1
+  },
+  {
+    "name": "Harvest",
+    "category": "Productivity and Project Management",
+    "one_line_description": "Sign in to Harvest account",
+    "auth_methods": [
+      "oauth2",
+      "saml"
+    ],
+    "self_serve": false,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "mcp",
+      "breadth_estimate": "moderate",
+      "mcp_exists": true
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://developers.harvestapp.com",
+    "confidence": null
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "api"
+            ]
+          }
+        },
+        "breadth_estimate": {
+          "type": "string",
+          "enum": [
+            "none"
+          ]
+        },
+        "mcp_exists": {
+          "type": "boolean"
+        }
+      }
+    },
+    "buildability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict",
+        "blocker"
+      ],
+      "properties": {
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "easy",
+            "moderate",
+            "hard"
+          ]
+        },
+        "blocker": {
+          "type": "string",
+          "enum": [
+            "none"
+          ]
+        }
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://docs.stripe.com/api",
+    "name": "Stripe"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://plaid.com/docs/"
+      },
+      "confidence": {
+        "type": "number",
+        "value": "1"
+      }
+    },
+    "evidence_url": "https://plaid.com/docs/",
+    "name": "Plaid"
+  },
+  {
+    "type": "object",
+    "name": "Binance",
+    "category": "Finance and Fintech",
+    "one_line_description": "none_found",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "false",
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "none_found",
+      "breadth_estimate": "unknown",
+      "mcp_exists": "none_found"
+    },
+    "buildability": {
+      "verdict": "not_buildable",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://binance-docs.github.io",
+    "confidence": "0"
+  },
+  {
+    "name": "Paygent Connect",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "",
+    "confidence": 0.0
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://r.jina.ai/http://r.jina.ai/http://https://ipayx.ai/developers"
+      },
+      "confidence": {
+        "type": "number",
+        "value": 0
+      }
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://ipayx.ai/developers",
+    "name": "iPayX"
+  },
+  {
+    "name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "one_line_description": "Intuit Developer Platform for building QuickBooks apps",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://developer.intuit.com",
+    "confidence": 1
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat",
+            "saml",
+            "none_found",
+            "unknown"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "none",
+          "signup_required",
+          "paid_plan",
+          "approval_required",
+          "partner_program",
+          "enterprise_only",
+          "not_public",
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found",
+              "webhook_only",
+              "api",
+              "sdk",
+              "graphql",
+              "mcp",
+              "mixed",
+              "unknown"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "none",
+              "narrow",
+              "moderate",
+              "broad",
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "easy",
+              "moderate",
+              "hard",
+              "not_buildable",
+              "unknown"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "none",
+              "no_public_api_found",
+              "partner_or_enterprise_gate",
+              "oauth_app_review",
+              "api_docs_unclear",
+              "limited_api_surface",
+              "paid_plan_required",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      }
+    },
+    "evidence_url": "https://developer.xero.com",
+    "name": "Xero"
+  },
+  {
+    "name": "Brex",
+    "category": "Finance and Fintech",
+    "one_line_description": "Fully unified spend platform with global corporate cards, expense management, reimbursements, travel, and bill pay.",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": true,
+    "gate_type": "none",
+    "api_surface": {
+      "type": "api",
+      "breadth_estimate": "moderate",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "easy",
+      "blocker": "none"
+    },
+    "evidence_url": "https://developer.brex.com",
+    "confidence": 1
+  },
+  {
+    "name": "Ramp",
+    "category": "Finance and Fintech",
+    "one_line_description": "null",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "unknown",
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": "unknown"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://docs.ramp.com",
+    "confidence": "none_found"
+  },
+  {
+    "name": "PitchBook",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://pitchbook.com/",
+    "confidence": 0.0
+  },
+  {
+    "name": "NotebookLM",
+    "category": "AI, Research and Media-native",
+    "one_line_description": "Gemini-powered AI code-optimization agent",
+    "auth_methods": [
+      "none_found"
+    ],
+    "self_serve": "unknown",
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "graphql",
+      "breadth_estimate": "moderate",
+      "mcp_exists": "false"
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://docs.cloud.google.com",
+    "confidence": "none_found"
+  },
+  {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "category",
+      "one_line_description",
+      "auth_methods",
+      "self_serve",
+      "gate_type",
+      "api_surface",
+      "buildability",
+      "evidence_url",
+      "confidence"
+    ],
+    "properties": {
+      "name": {
+        "type": "string"
+      },
+      "category": {
+        "type": "string"
+      },
+      "one_line_description": {
+        "type": "string"
+      },
+      "auth_methods": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "none_found"
+          ]
+        }
+      },
+      "self_serve": {
+        "type": "boolean"
+      },
+      "gate_type": {
+        "type": "string",
+        "enum": [
+          "unknown"
+        ]
+      },
+      "api_surface": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "breadth_estimate",
+          "mcp_exists"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "none_found"
+            ]
+          },
+          "breadth_estimate": {
+            "type": "string",
+            "enum": [
+              "unknown"
+            ]
+          },
+          "mcp_exists": {
+            "type": "boolean"
+          }
+        }
+      },
+      "buildability": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "verdict",
+          "blocker"
+        ],
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "none"
+            ]
+          },
+          "blocker": {
+            "type": "string",
+            "enum": [
+              "unknown"
+            ]
+          }
+        }
+      },
+      "evidence_url": {
+        "type": "string",
+        "value": "https://r.jina.ai/http://r.jina.ai/http://https://help.otter.ai/developers"
+      },
+      "confidence": {
+        "type": "number",
+        "value": "0"
+      }
+    },
+    "evidence_url": "https://r.jina.ai/http://r.jina.ai/http://https://help.otter.ai/developers",
+    "name": "Otter AI"
+  },
+  {
+    "name": "Fathom",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://fathom.video",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  },
+  {
+    "name": "Consensus",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://consensus.app",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  },
+  {
+    "name": "Reducto",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://reducto.ai/",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  },
+  {
+    "name": "Devin",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://docs.devin.ai/",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  },
+  {
+    "name": "higgsfield",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://higgsfield.ai/cli",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  },
+  {
+    "name": "Mermaid CLI",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://github.com/mermaid-js/mermaid-cli",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  },
+  {
+    "name": "YouTube Transcript",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://transcriptapi.com/",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  },
+  {
+    "name": "Grain",
+    "category": "unknown",
+    "one_line_description": "",
+    "auth_methods": [],
+    "self_serve": false,
+    "gate_type": "unknown",
+    "api_surface": {
+      "type": "unknown",
+      "breadth_estimate": "unknown",
+      "mcp_exists": false
+    },
+    "buildability": {
+      "verdict": "unknown",
+      "blocker": "unknown"
+    },
+    "evidence_url": "https://grain.com/",
+    "confidence": 0.0,
+    "status": "could_not_research",
+    "reason": "Fetch failed or no text found during research."
+  }
+]

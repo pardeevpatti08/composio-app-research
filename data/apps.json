@@ -1,0 +1,504 @@
+{
+  "apps": [
+    {
+      "name": "Salesforce",
+      "homepage_url": "https://salesforce.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "HubSpot",
+      "homepage_url": "https://hubspot.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Pipedrive",
+      "homepage_url": "https://pipedrive.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Attio",
+      "homepage_url": "https://attio.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Twenty",
+      "homepage_url": "https://twenty.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Podio",
+      "homepage_url": "https://podio.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Zoho CRM",
+      "homepage_url": "https://zoho.com/crm",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Close",
+      "homepage_url": "https://close.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Copper",
+      "homepage_url": "https://copper.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "DealCloud",
+      "homepage_url": "https://api.docs.dealcloud.com/",
+      "category_hint": "CRM and Sales"
+    },
+    {
+      "name": "Zendesk",
+      "homepage_url": "https://zendesk.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Intercom",
+      "homepage_url": "https://intercom.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Freshdesk",
+      "homepage_url": "https://freshdesk.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Front",
+      "homepage_url": "https://front.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Pylon",
+      "homepage_url": "https://usepylon.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "LiveAgent",
+      "homepage_url": "https://liveagent.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Plain",
+      "homepage_url": "https://plain.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Help Scout",
+      "homepage_url": "https://helpscout.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Gorgias",
+      "homepage_url": "https://gorgias.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Gladly",
+      "homepage_url": "https://gladly.com/",
+      "category_hint": "Support and Helpdesk"
+    },
+    {
+      "name": "Slack",
+      "homepage_url": "https://slack.com/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Twilio",
+      "homepage_url": "https://twilio.com/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Zoho Cliq",
+      "homepage_url": "https://zoho.com/cliq",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Lark (Larksuite)",
+      "homepage_url": "https://open.larksuite.com/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Pumble",
+      "homepage_url": "https://pumble.com/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Discord",
+      "homepage_url": "https://discord.com/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Telegram",
+      "homepage_url": "https://core.telegram.org/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "WhatsApp Business",
+      "homepage_url": "https://developers.facebook.com/docs/whatsapp",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Aircall",
+      "homepage_url": "https://aircall.io/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Vonage",
+      "homepage_url": "https://developer.vonage.com/",
+      "category_hint": "Communications and Messaging"
+    },
+    {
+      "name": "Google Ads",
+      "homepage_url": "https://developers.google.com/google-ads",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "Meta Ads",
+      "homepage_url": "https://developers.facebook.com/docs/marketing-apis",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "LinkedIn Ads",
+      "homepage_url": "https://learn.microsoft.com/linkedin/marketing",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "GoHighLevel",
+      "homepage_url": "https://highlevel.stoplight.io/",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "Mailchimp",
+      "homepage_url": "https://mailchimp.com/developer",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "Klaviyo",
+      "homepage_url": "https://developers.klaviyo.com/",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "systeme.io",
+      "homepage_url": "https://systeme.io/",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "Pinterest",
+      "homepage_url": "https://developers.pinterest.com/",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "Threads (Meta)",
+      "homepage_url": "https://developers.facebook.com/docs/threads",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "SendGrid",
+      "homepage_url": "https://sendgrid.com/",
+      "category_hint": "Marketing, Ads, Email and Social"
+    },
+    {
+      "name": "Shopify",
+      "homepage_url": "https://shopify.dev",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "WooCommerce",
+      "homepage_url": "https://woocommerce.com/document/woocommerce-rest-api",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "BigCommerce",
+      "homepage_url": "https://developer.bigcommerce.com/",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "Salesforce Commerce Cloud",
+      "homepage_url": "https://developer.salesforce.com/docs/commerce",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "Magento (Adobe Commerce)",
+      "homepage_url": "https://developer.adobe.com/commerce",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "Squarespace",
+      "homepage_url": "https://developers.squarespace.com/",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "Ecwid",
+      "homepage_url": "https://api-docs.ecwid.com/",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "Gumroad",
+      "homepage_url": "https://gumroad.com/api",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "Amazon Selling Partner",
+      "homepage_url": "https://developer-docs.amazon.com/sp-api",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "fanbasis",
+      "homepage_url": "https://fanbasis.com/",
+      "category_hint": "Ecommerce"
+    },
+    {
+      "name": "DataForSEO",
+      "homepage_url": "https://docs.dataforseo.com/",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "SE Ranking",
+      "homepage_url": "https://seranking.com/api",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "Ahrefs",
+      "homepage_url": "https://ahrefs.com/api",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "MrScraper",
+      "homepage_url": "https://docs.mrscraper.com/",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "Apify",
+      "homepage_url": "https://docs.apify.com/",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "Firecrawl",
+      "homepage_url": "https://firecrawl.dev",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "Bright Data",
+      "homepage_url": "https://brightdata.com/",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "Sherlock",
+      "homepage_url": "https://github.com/sherlock-project/sherlock",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "Waterfall.io",
+      "homepage_url": "https://waterfall.io/",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "Clay",
+      "homepage_url": "https://clay.com/",
+      "category_hint": "Data, SEO and Scraping"
+    },
+    {
+      "name": "GitHub",
+      "homepage_url": "https://docs.github.com/rest",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Vercel",
+      "homepage_url": "https://vercel.com/docs/rest-api",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Netlify",
+      "homepage_url": "https://docs.netlify.com/api",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Cloudflare",
+      "homepage_url": "https://developers.cloudflare.com/api",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Supabase",
+      "homepage_url": "https://supabase.com/docs",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Neo4j",
+      "homepage_url": "https://neo4j.com/docs/api",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Snowflake",
+      "homepage_url": "https://docs.snowflake.com/",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "MongoDB Atlas",
+      "homepage_url": "https://mongodb.com/docs/atlas/api",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Datadog",
+      "homepage_url": "https://docs.datadoghq.com/api",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Sentry",
+      "homepage_url": "https://docs.sentry.io/api",
+      "category_hint": "Developer, Infra and Data platforms"
+    },
+    {
+      "name": "Notion",
+      "homepage_url": "https://developers.notion.com/",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Airtable",
+      "homepage_url": "https://airtable.com/developers",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Linear",
+      "homepage_url": "https://developers.linear.app",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Jira",
+      "homepage_url": "https://developer.atlassian.com/",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Asana",
+      "homepage_url": "https://developers.asana.com/",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Monday.com",
+      "homepage_url": "https://developer.monday.com/",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "ClickUp",
+      "homepage_url": "https://clickup.com/api",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Coda",
+      "homepage_url": "https://coda.io/developers",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Smartsheet",
+      "homepage_url": "https://smartsheet.com/developers",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Harvest",
+      "homepage_url": "https://harvestapp.com/",
+      "category_hint": "Productivity and Project Management"
+    },
+    {
+      "name": "Stripe",
+      "homepage_url": "https://stripe.com/docs/api",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "Plaid",
+      "homepage_url": "https://plaid.com/docs",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "Binance",
+      "homepage_url": "https://binance-docs.github.io/",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "Paygent Connect",
+      "homepage_url": "",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "iPayX",
+      "homepage_url": "https://ipayx.ai/docs",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "QuickBooks",
+      "homepage_url": "https://developer.intuit.com/",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "Xero",
+      "homepage_url": "https://developer.xero.com/",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "Brex",
+      "homepage_url": "https://developer.brex.com/",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "Ramp",
+      "homepage_url": "https://docs.ramp.com/",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "PitchBook",
+      "homepage_url": "https://pitchbook.com/",
+      "category_hint": "Finance and Fintech"
+    },
+    {
+      "name": "NotebookLM",
+      "homepage_url": "https://cloud.google.com/gemini",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "Otter AI",
+      "homepage_url": "https://help.otter.ai/",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "Fathom",
+      "homepage_url": "https://fathom.video",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "Consensus",
+      "homepage_url": "https://consensus.app",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "Reducto",
+      "homepage_url": "https://reducto.ai/",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "Devin",
+      "homepage_url": "https://docs.devin.ai/",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "higgsfield",
+      "homepage_url": "https://higgsfield.ai/cli",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "Mermaid CLI",
+      "homepage_url": "https://github.com/mermaid-js/mermaid-cli",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "YouTube Transcript",
+      "homepage_url": "https://transcriptapi.com/",
+      "category_hint": "AI, Research and Media-native"
+    },
+    {
+      "name": "Grain",
+      "homepage_url": "https://grain.com/",
+      "category_hint": "AI, Research and Media-native"
+    }
+  ]
+}

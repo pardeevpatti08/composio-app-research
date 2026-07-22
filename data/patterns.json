@@ -1,0 +1,228 @@
+{
+  "record_count": 100,
+  "auth_methods": [
+    {
+      "name": "api_key",
+      "count": 40,
+      "share": 0.265
+    },
+    {
+      "name": "oauth2",
+      "count": 39,
+      "share": 0.258
+    },
+    {
+      "name": "bearer_token",
+      "count": 14,
+      "share": 0.093
+    },
+    {
+      "name": "basic_auth",
+      "count": 13,
+      "share": 0.086
+    },
+    {
+      "name": "none_found",
+      "count": 12,
+      "share": 0.079
+    },
+    {
+      "name": "jwt",
+      "count": 10,
+      "share": 0.066
+    },
+    {
+      "name": "pat",
+      "count": 10,
+      "share": 0.066
+    },
+    {
+      "name": "saml",
+      "count": 10,
+      "share": 0.066
+    }
+  ],
+  "blockers": [
+    {
+      "name": "unknown",
+      "count": 53,
+      "share": 0.53
+    },
+    {
+      "name": "none",
+      "count": 44,
+      "share": 0.44
+    },
+    {
+      "name": "api_docs_unclear",
+      "count": 1,
+      "share": 0.01
+    },
+    {
+      "name": "limited_api_surface",
+      "count": 1,
+      "share": 0.01
+    },
+    {
+      "name": "none_found",
+      "count": 1,
+      "share": 0.01
+    }
+  ],
+  "categories": [
+    {
+      "name": "unknown",
+      "count": 40,
+      "share": 0.4
+    },
+    {
+      "name": "Productivity and Project Management",
+      "count": 7,
+      "share": 0.07
+    },
+    {
+      "name": "SaaS",
+      "count": 5,
+      "share": 0.05
+    },
+    {
+      "name": "Communications and Messaging",
+      "count": 5,
+      "share": 0.05
+    },
+    {
+      "name": "Marketing, Ads, Email and Social",
+      "count": 5,
+      "share": 0.05
+    },
+    {
+      "name": "Ecommerce",
+      "count": 5,
+      "share": 0.05
+    },
+    {
+      "name": "Support and Helpdesk",
+      "count": 4,
+      "share": 0.04
+    },
+    {
+      "name": "Developer, Infra and Data platforms",
+      "count": 4,
+      "share": 0.04
+    }
+  ],
+  "self_serve_by_category": {
+    "64da85507e9e01003fb6c1cb": {
+      "self_serve": 0,
+      "gated": 1
+    },
+    "AI, Research and Media-native": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "Actors": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "Apps/Developer Platform": {
+      "self_serve": 0,
+      "gated": 1
+    },
+    "CRM and Sales": {
+      "self_serve": 2,
+      "gated": 1
+    },
+    "Communications and Messaging": {
+      "self_serve": 3,
+      "gated": 2
+    },
+    "Company": {
+      "self_serve": 0,
+      "gated": 1
+    },
+    "Customer Support Software": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "Data, SEO and Scraping": {
+      "self_serve": 2,
+      "gated": 0
+    },
+    "Developer, Infra and Data platforms": {
+      "self_serve": 4,
+      "gated": 0
+    },
+    "Ecommerce": {
+      "self_serve": 5,
+      "gated": 0
+    },
+    "Finance and Fintech": {
+      "self_serve": 4,
+      "gated": 0
+    },
+    "Graph Database": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "Low-Code / No-Code Solution": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "Marketing, Ads, Email and Social": {
+      "self_serve": 3,
+      "gated": 2
+    },
+    "Productivity Tool": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "Productivity and Project Management": {
+      "self_serve": 6,
+      "gated": 1
+    },
+    "Research": {
+      "self_serve": 0,
+      "gated": 2
+    },
+    "Research Records": {
+      "self_serve": 0,
+      "gated": 1
+    },
+    "SEO Platform": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "SaaS": {
+      "self_serve": 4,
+      "gated": 1
+    },
+    "SaaS Developer Platform": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "SaaS developer-platform": {
+      "self_serve": 1,
+      "gated": 0
+    },
+    "Support and Helpdesk": {
+      "self_serve": 4,
+      "gated": 0
+    },
+    "font-family": {
+      "self_serve": 0,
+      "gated": 1
+    },
+    "unknown": {
+      "self_serve": 0,
+      "gated": 40
+    }
+  },
+  "insights": [
+    "api_key is the most common observed auth method, appearing in 40 of 100 researched apps.",
+    "Auth method distribution (top 4): api_key: 40, oauth2: 39, bearer_token: 14, basic_auth: 13.",
+    "The most common buildability blocker is unknown, affecting 53 apps.",
+    "unknown has the highest gated count in this dataset: 40 gated vs 0 self-serve apps.",
+    "Categories dominated by self-serve: Communications and Messaging, Marketing, Ads, Email and Social, CRM and Sales. Categories heavily gated: unknown, Research, Apps/Developer Platform.",
+    "Integration readiness: 38 apps are 'easy wins' (no blockers, easy/moderate buildability), while 31 require outreach or unblocking."
+  ]
+}

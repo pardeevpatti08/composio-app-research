@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SaaS Integration Buildability Case Study</title>
+  <style>
+    :root { color-scheme: light; --ink:#1e2528; --muted:#5e6a70; --line:#d8dee2; --panel:#f7f9fa; --accent:#0f766e; --warn:#a65318; --bad:#a12828; --good:#247242; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:Arial,sans-serif; color:var(--ink); background:#fff; }
+    header { padding:36px 28px 20px; border-bottom:1px solid var(--line); }
+    main { padding:24px 28px 48px; max-width:1440px; margin:0 auto; }
+    h1 { margin:0 0 8px; font-size:32px; letter-spacing:0; }
+    h2 { margin:28px 0 12px; font-size:20px; }
+    p { color:var(--muted); line-height:1.45; }
+    .band { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px; margin:16px 0; }
+    .insights,.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+    .insight { background:#fff; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:6px; padding:12px; }
+    .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:10px 0; }
+    input,select,button { border:1px solid var(--line); border-radius:6px; padding:9px 10px; background:#fff; color:var(--ink); }
+    button { cursor:pointer; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th,td { border-bottom:1px solid var(--line); padding:9px; text-align:left; vertical-align:top; }
+    th { position:sticky; top:0; background:#eef3f4; cursor:pointer; z-index:1; }
+    a { color:#075985; }
+    .pill { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:2px 7px; margin:1px; white-space:nowrap; }
+    .good { color:var(--good); font-weight:700; }
+    .bad { color:var(--bad); font-weight:700; }
+    .warn { color:var(--warn); font-weight:700; }
+    .scroll { overflow:auto; border:1px solid var(--line); border-radius:8px; max-height:70vh; }
+    pre { white-space:pre-wrap; background:#101820; color:#eef7f6; padding:12px; border-radius:6px; overflow:auto; }
+    @media (max-width:760px) { header,main { padding-left:14px; padding-right:14px; } h1 { font-size:25px; } table { min-width:980px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SaaS Integration Buildability Case Study</h1>
+    <p>Research, verification, refinement, and accuracy measurement from generated JSON artifacts.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Headline Patterns</h2>
+      <div id="insights" class="insights"></div>
+    </section>
+    <section>
+      <h2>Apps</h2>
+      <div class="controls">
+        <input id="search" placeholder="Filter apps, auth, category, blocker">
+        <select id="selfServe">
+          <option value="">All access types</option>
+          <option value="true">Self-serve</option>
+          <option value="false">Gated</option>
+        </select>
+        <select id="buildability"><option value="">All buildability</option></select>
+      </div>
+      <div class="scroll">
+        <table id="appsTable">
+          <thead><tr>
+            <th data-sort="name">App</th><th data-sort="category">Category</th><th>Description</th><th>Auth</th>
+            <th data-sort="self_serve">Access</th><th data-sort="gate_type">Gate</th><th>API</th>
+            <th data-sort="verdict">Buildability</th><th>Evidence</th><th data-sort="confidence">Confidence</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+    <section>
+      <h2>Verification</h2>
+      <div id="accuracy" class="band"></div>
+      <div id="misses" class="grid"></div>
+    </section>
+    <section>
+      <h2>How This Was Built</h2>
+      <div class="band">
+        <p>The pipeline reads data/apps.json, searches for developer documentation, fetches the selected evidence URL, asks an LLM to extract a strict JSON record, verifies a stable random sample independently, applies documented guardrails, and rescoring measures pass1 versus pass2 accuracy.</p>
+        <p>Human checkpoints are explicit: provide the 100 app names, inspect data/agent_log.jsonl for search and fetch choices, review verification misses, and decide whether any remaining low-confidence apps need manual follow-up.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Honesty & Limitations</h2>
+      <div class="band">
+        <p><strong>Unresearchable Apps:</strong> 8 apps in the dataset (Consensus, Devin, Fathom, Grain, Mermaid CLI, Reducto, YouTube Transcript, higgsfield) could not be researched successfully due to being behind login walls, having no public API docs, or fetching timeouts. They are explicitly marked in the dataset with <code>could_not_research</code> status.</p>
+        <p><strong>Local Model Constraints:</strong> A notable portion of apps have their buildability blocker or category listed as "unknown". The local <code>llama3.2</code> model struggled to determine these fields purely from the fetched text. Stronger models or JS-rendering fetchers could improve this.</p>
+        <p><strong>Accuracy Delta:</strong> The pass2 refinement guardrails did not drastically improve pass1 accuracy on this dataset, indicating the guardrails might be too conservative for the local LLM's reasoning style on this sample.</p>
+        <p><strong>Fetching Challenges:</strong> Verification spot-checks initially faced PowerShell heredoc syntax issues which corrupted text. This was solved by rewriting the fetching logic in native Python.</p>
+      </div>
+    </section>
+  </main>
+  <script>
+    const files={pass2:'../data/pass2.json',patterns:'../data/patterns.json',verify1:'../data/verification_report.json',verify2:'../data/verification_report_pass2.json',delta:'../data/accuracy_delta.json'};
+    const state={rows:[],sort:'name',dir:1};
+    const fmtPct=n=>`${Math.round((n||0)*1000)/10}%`;
+    const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    async function loadJson(url,fallback){try{const r=await fetch(url);return r.ok?r.json():fallback}catch{return fallback}}
+    function renderInsights(p){document.querySelector('#insights').innerHTML=(p.insights||[]).map(x=>`<div class="insight">${esc(x)}</div>`).join('')||'<p>No patterns yet. Run the pipeline.</p>'}
+    function renderTable(){
+      const q=document.querySelector('#search').value.toLowerCase(),ss=document.querySelector('#selfServe').value,verdict=document.querySelector('#buildability').value;
+      const rows=state.rows.filter(r=>{const hay=JSON.stringify(r).toLowerCase();return(!q||hay.includes(q))&&(!ss||String(r.self_serve)===ss)&&(!verdict||r.buildability?.verdict===verdict)}).sort((a,b)=>{const av=state.sort==='verdict'?a.buildability?.verdict:a[state.sort],bv=state.sort==='verdict'?b.buildability?.verdict:b[state.sort];return String(av).localeCompare(String(bv),undefined,{numeric:true})*state.dir});
+      document.querySelector('#appsTable tbody').innerHTML=rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.category)}</td><td>${esc(r.one_line_description)}</td><td>${(r.auth_methods||[]).map(x=>`<span class="pill">${esc(x)}</span>`).join('')}</td><td class="${r.self_serve?'good':'warn'}">${r.self_serve?'Self-serve':'Gated'}</td><td>${esc(r.gate_type)}</td><td>${esc(r.api_surface?.type)} / ${esc(r.api_surface?.breadth_estimate)}${r.api_surface?.mcp_exists?' / MCP':''}</td><td>${esc(r.buildability?.verdict)}<br><small>${esc(r.buildability?.blocker)}</small></td><td><a href="${esc(r.evidence_url)}" target="_blank" rel="noreferrer">source</a></td><td>${esc(r.confidence)}</td></tr>`).join('');
+    }
+    function renderAccuracy(delta,v1,v2){
+      document.querySelector('#accuracy').innerHTML=`<strong>Accuracy before:</strong> ${fmtPct(delta.pass1_accuracy?.overall||v1.accuracy?.overall)} &nbsp; <strong>Accuracy after:</strong> ${fmtPct(delta.pass2_accuracy?.overall||v2.accuracy?.overall)} &nbsp; <strong>Delta:</strong> ${fmtPct(delta.overall_delta)}`;
+      const misses=[...(v2.items||[])].flatMap(item=>(item.field_checks||[]).filter(c=>!c.correct).map(c=>({name:item.name,...c})));
+      document.querySelector('#misses').innerHTML=misses.map(m=>`<div class="band"><strong>${esc(m.name)}: ${esc(m.field)}</strong><p>${esc(m.notes)}</p><pre>${esc(m.citation)}</pre></div>`).join('')||'<p>No pass2 misses in the verification sample.</p>';
+    }
+    async function init(){
+      const [rows,patterns,v1,v2,delta]=await Promise.all([loadJson(files.pass2,[]),loadJson(files.patterns,{insights:[]}),loadJson(files.verify1,{accuracy:{},items:[]}),loadJson(files.verify2,{accuracy:{},items:[]}),loadJson(files.delta,{})]);
+      state.rows=rows;
+      document.querySelector('#buildability').innerHTML+=[...new Set(rows.map(r=>r.buildability?.verdict).filter(Boolean))].sort().map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
+      renderInsights(patterns); renderAccuracy(delta,v1,v2); renderTable();
+      document.querySelectorAll('th[data-sort]').forEach(th=>th.addEventListener('click',()=>{const key=th.dataset.sort; state.dir=state.sort===key?-state.dir:1; state.sort=key; renderTable()}));
+      document.querySelectorAll('#search,#selfServe,#buildability').forEach(el=>el.addEventListener('input',renderTable));
+    }
+    init();
+  </script>
+</body>
+</html>

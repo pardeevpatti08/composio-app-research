@@ -1,0 +1,481 @@
+{
+  "input_file": "pass1.json",
+  "sample": [
+    "Attio",
+    "Binance",
+    "Bright Data",
+    "Cloudflare",
+    "Copper",
+    "Google Ads",
+    "Harvest",
+    "Help Scout",
+    "MrScraper",
+    "Neo4j",
+    "Netlify",
+    "Pumble",
+    "Salesforce",
+    "SendGrid",
+    "Sherlock",
+    "Twenty",
+    "WhatsApp Business",
+    "systeme.io"
+  ],
+  "accuracy": {
+    "overall": 0,
+    "correct": 0,
+    "total": 0,
+    "by_field": {}
+  },
+  "items": [
+    {
+      "name": "Attio",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Attio",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Binance",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Binance",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Bright Data",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Bright Data",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Cloudflare",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Cloudflare",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Copper",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Copper",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Google Ads",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Google Ads",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Harvest",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Harvest",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Help Scout",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Help Scout",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "MrScraper",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "MrScraper",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Neo4j",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Neo4j",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Netlify",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Netlify",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Pumble",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Pumble",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Salesforce",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Salesforce",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "SendGrid",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "SendGrid",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Sherlock",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Sherlock",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "Twenty",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "Twenty",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "WhatsApp Business",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "WhatsApp Business",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    },
+    {
+      "name": "systeme.io",
+      "evidence_url": "",
+      "field_checks": [],
+      "ground_truth": {
+        "name": "systeme.io",
+        "category": "unknown",
+        "one_line_description": "",
+        "auth_methods": [],
+        "self_serve": false,
+        "gate_type": "unknown",
+        "api_surface": {
+          "type": "unknown",
+          "breadth_estimate": "unknown",
+          "mcp_exists": false
+        },
+        "buildability": {
+          "verdict": "unknown",
+          "blocker": "unknown"
+        },
+        "evidence_url": "",
+        "confidence": 0.0
+      },
+      "notes": "RuntimeError('The Ollama Python package is not available. Install it with pip install ollama.')"
+    }
+  ]
+}

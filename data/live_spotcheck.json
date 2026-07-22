@@ -1,0 +1,408 @@
+{
+  "generated_at": "2026-07-22T20:44:24.275977+00:00",
+  "method": "native_python_urllib_no_shell",
+  "apps_checked": [
+    "GitHub",
+    "Stripe",
+    "Slack",
+    "Notion",
+    "HubSpot"
+  ],
+  "results": [
+    {
+      "app": "GitHub",
+      "evidence_url": "https://docs.github.com/en/rest",
+      "fetched_ok": true,
+      "page_text_length": 6310,
+      "signals": {
+        "auth_methods_found": [
+          "oauth2"
+        ],
+        "self_serve_signals": false,
+        "api_types_found": [
+          "rest"
+        ]
+      },
+      "checks": [
+        {
+          "source": "pass1",
+          "field": "auth_methods",
+          "recorded_value": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat"
+          ],
+          "found_in_page": [
+            "oauth2"
+          ],
+          "match": true,
+          "notes": "overlap=['oauth2']"
+        },
+        {
+          "source": "pass1",
+          "field": "self_serve",
+          "recorded_value": true,
+          "found_in_page": false,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass1",
+          "field": "api_surface.type",
+          "recorded_value": "api",
+          "found_in_page": [
+            "rest"
+          ],
+          "match": true,
+          "notes": "expected=rest"
+        },
+        {
+          "source": "pass2",
+          "field": "auth_methods",
+          "recorded_value": [
+            "api_key",
+            "oauth2",
+            "basic_auth",
+            "bearer_token",
+            "jwt",
+            "pat"
+          ],
+          "found_in_page": [
+            "oauth2"
+          ],
+          "match": true,
+          "notes": "overlap=['oauth2']"
+        },
+        {
+          "source": "pass2",
+          "field": "self_serve",
+          "recorded_value": true,
+          "found_in_page": false,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass2",
+          "field": "api_surface.type",
+          "recorded_value": "api",
+          "found_in_page": [
+            "rest"
+          ],
+          "match": true,
+          "notes": "expected=rest"
+        }
+      ],
+      "notes": "Live-fetched 6310 chars of text"
+    },
+    {
+      "app": "Stripe",
+      "evidence_url": "https://docs.stripe.com/api",
+      "fetched_ok": true,
+      "page_text_length": 8819,
+      "signals": {
+        "auth_methods_found": [
+          "api_key"
+        ],
+        "self_serve_signals": false,
+        "api_types_found": []
+      },
+      "checks": [
+        {
+          "source": "pass1",
+          "field": "auth_methods",
+          "recorded_value": [],
+          "found_in_page": [
+            "api_key"
+          ],
+          "match": false,
+          "notes": "no overlap"
+        },
+        {
+          "source": "pass1",
+          "field": "self_serve",
+          "recorded_value": false,
+          "found_in_page": false,
+          "match": true,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass1",
+          "field": "api_surface.type",
+          "recorded_value": "unknown",
+          "found_in_page": [],
+          "match": false,
+          "notes": "expected=unknown"
+        },
+        {
+          "source": "pass2",
+          "field": "auth_methods",
+          "recorded_value": [],
+          "found_in_page": [
+            "api_key"
+          ],
+          "match": false,
+          "notes": "no overlap"
+        },
+        {
+          "source": "pass2",
+          "field": "self_serve",
+          "recorded_value": false,
+          "found_in_page": false,
+          "match": true,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass2",
+          "field": "api_surface.type",
+          "recorded_value": "unknown",
+          "found_in_page": [],
+          "match": false,
+          "notes": "expected=unknown"
+        }
+      ],
+      "notes": "Live-fetched 8819 chars of text"
+    },
+    {
+      "app": "Slack",
+      "evidence_url": "https://docs.slack.dev/authentication",
+      "fetched_ok": true,
+      "page_text_length": 2814,
+      "signals": {
+        "auth_methods_found": [
+          "oauth2"
+        ],
+        "self_serve_signals": false,
+        "api_types_found": []
+      },
+      "checks": [
+        {
+          "source": "pass1",
+          "field": "auth_methods",
+          "recorded_value": [
+            "oauth2"
+          ],
+          "found_in_page": [
+            "oauth2"
+          ],
+          "match": true,
+          "notes": "overlap=['oauth2']"
+        },
+        {
+          "source": "pass1",
+          "field": "self_serve",
+          "recorded_value": true,
+          "found_in_page": false,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass1",
+          "field": "api_surface.type",
+          "recorded_value": "api",
+          "found_in_page": [],
+          "match": false,
+          "notes": "expected=rest"
+        },
+        {
+          "source": "pass2",
+          "field": "auth_methods",
+          "recorded_value": [
+            "oauth2"
+          ],
+          "found_in_page": [
+            "oauth2"
+          ],
+          "match": true,
+          "notes": "overlap=['oauth2']"
+        },
+        {
+          "source": "pass2",
+          "field": "self_serve",
+          "recorded_value": true,
+          "found_in_page": false,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass2",
+          "field": "api_surface.type",
+          "recorded_value": "api",
+          "found_in_page": [],
+          "match": false,
+          "notes": "expected=rest"
+        }
+      ],
+      "notes": "Live-fetched 2814 chars of text"
+    },
+    {
+      "app": "Notion",
+      "evidence_url": "https://developers.notion.com/reference/intro",
+      "fetched_ok": true,
+      "page_text_length": 7546,
+      "signals": {
+        "auth_methods_found": [
+          "bearer_token",
+          "oauth2",
+          "pat"
+        ],
+        "self_serve_signals": false,
+        "api_types_found": [
+          "sdk",
+          "webhook"
+        ]
+      },
+      "checks": [
+        {
+          "source": "pass1",
+          "field": "auth_methods",
+          "recorded_value": [
+            "bearer_token"
+          ],
+          "found_in_page": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "match": true,
+          "notes": "overlap=['bearer_token']"
+        },
+        {
+          "source": "pass1",
+          "field": "self_serve",
+          "recorded_value": true,
+          "found_in_page": false,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass1",
+          "field": "api_surface.type",
+          "recorded_value": "api",
+          "found_in_page": [
+            "sdk",
+            "webhook"
+          ],
+          "match": false,
+          "notes": "expected=rest"
+        },
+        {
+          "source": "pass2",
+          "field": "auth_methods",
+          "recorded_value": [
+            "bearer_token"
+          ],
+          "found_in_page": [
+            "bearer_token",
+            "oauth2",
+            "pat"
+          ],
+          "match": true,
+          "notes": "overlap=['bearer_token']"
+        },
+        {
+          "source": "pass2",
+          "field": "self_serve",
+          "recorded_value": true,
+          "found_in_page": false,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass2",
+          "field": "api_surface.type",
+          "recorded_value": "api",
+          "found_in_page": [
+            "sdk",
+            "webhook"
+          ],
+          "match": false,
+          "notes": "expected=rest"
+        }
+      ],
+      "notes": "Live-fetched 7546 chars of text"
+    },
+    {
+      "app": "HubSpot",
+      "evidence_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+      "fetched_ok": true,
+      "page_text_length": 120000,
+      "signals": {
+        "auth_methods_found": [
+          "oauth2"
+        ],
+        "self_serve_signals": true,
+        "api_types_found": [
+          "sdk"
+        ]
+      },
+      "checks": [
+        {
+          "source": "pass1",
+          "field": "auth_methods",
+          "recorded_value": [
+            "OAuth",
+            "API Key"
+          ],
+          "found_in_page": [
+            "oauth2"
+          ],
+          "match": false,
+          "notes": "no overlap"
+        },
+        {
+          "source": "pass1",
+          "field": "self_serve",
+          "recorded_value": false,
+          "found_in_page": true,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass1",
+          "field": "api_surface.type",
+          "recorded_value": "oauth2",
+          "found_in_page": [
+            "sdk"
+          ],
+          "match": false,
+          "notes": "expected=oauth2"
+        },
+        {
+          "source": "pass2",
+          "field": "auth_methods",
+          "recorded_value": [
+            "OAuth",
+            "API Key"
+          ],
+          "found_in_page": [
+            "oauth2"
+          ],
+          "match": false,
+          "notes": "no overlap"
+        },
+        {
+          "source": "pass2",
+          "field": "self_serve",
+          "recorded_value": false,
+          "found_in_page": true,
+          "match": false,
+          "notes": "signal-based comparison"
+        },
+        {
+          "source": "pass2",
+          "field": "api_surface.type",
+          "recorded_value": "mixed",
+          "found_in_page": [
+            "sdk"
+          ],
+          "match": false,
+          "notes": "mixed -> multiple types"
+        }
+      ],
+      "notes": "Live-fetched 120000 chars of text"
+    }
+  ]
+}

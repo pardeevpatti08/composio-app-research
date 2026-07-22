@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "appInput": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "homepage_url": { "type": "string" },
+        "docs_url": { "type": "string" },
+        "category_hint": { "type": "string" }
+      }
+    },
+    "apiSurface": {
+      "type": "object",
+      "required": ["type", "breadth_estimate", "mcp_exists"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["none_found", "webhook_only", "api", "sdk", "graphql", "mcp", "mixed", "unknown"]
+        },
+        "breadth_estimate": {
+          "type": "string",
+          "enum": ["none", "narrow", "moderate", "broad", "unknown"]
+        },
+        "mcp_exists": { "type": "boolean" }
+      }
+    },
+    "buildability": {
+      "type": "object",
+      "required": ["verdict", "blocker"],
+      "additionalProperties": false,
+      "properties": {
+        "verdict": {
+          "type": "string",
+          "enum": ["easy", "moderate", "hard", "not_buildable", "unknown"]
+        },
+        "blocker": {
+          "type": "string",
+          "enum": [
+            "none",
+            "no_public_api_found",
+            "partner_or_enterprise_gate",
+            "oauth_app_review",
+            "api_docs_unclear",
+            "limited_api_surface",
+            "paid_plan_required",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "researchRecord": {
+      "type": "object",
+      "required": [
+        "name",
+        "category",
+        "one_line_description",
+        "auth_methods",
+        "self_serve",
+        "gate_type",
+        "api_surface",
+        "buildability",
+        "evidence_url",
+        "confidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "category": { "type": "string", "minLength": 1 },
+        "one_line_description": { "type": "string", "minLength": 1 },
+        "auth_methods": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["api_key", "oauth2", "basic_auth", "bearer_token", "jwt", "pat", "saml", "none_found", "unknown"]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "self_serve": { "type": "boolean" },
+        "gate_type": {
+          "type": "string",
+          "enum": ["none", "signup_required", "paid_plan", "approval_required", "partner_program", "enterprise_only", "not_public", "unknown"]
+        },
+        "api_surface": { "$ref": "#/$defs/apiSurface" },
+        "buildability": { "$ref": "#/$defs/buildability" },
+        "evidence_url": { "type": "string", "format": "uri" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    }
+  },
+  "type": "object",
+  "required": ["research_record"],
+  "properties": {
+    "research_record": { "$ref": "#/$defs/researchRecord" }
+  }
+}

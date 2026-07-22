@@ -1,0 +1,19 @@
+{
+  "error_patterns_from_pass1": {
+    "self_serve": 5,
+    "api_surface.type": 2,
+    "api_surface.mcp_exists": 5,
+    "buildability.blocker": 4,
+    "api_surface.breadth_estimate": 1,
+    "buildability.verdict": 1,
+    "confidence": 2,
+    "gate_type": 2,
+    "auth_methods": 2,
+    "category": 1
+  },
+  "guardrails_applied": [
+    "Do not preserve mcp_exists=true unless MCP appears in the evidence URL.",
+    "Treat unknown auth plus no blocker as api_docs_unclear.",
+    "Always re-fetch documentation before extraction because research_one performs URL fetch before LLM extraction."
+  ]
+}
